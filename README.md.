@@ -1,0 +1,48 @@
+# Water Quality Prediction and Analysis
+
+## Project Description
+This project uses Machine Learning algorithms to predict whether water is potable or non-potable based on its physical and chemical properties.
+
+## Dataset
+- Total samples: 3,276
+- Input features: 9
+- Target column: Potability
+- 0 – Non-potable
+- 1 – Potable
+
+## Technologies Used
+- Python
+- Google Colab
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- Joblib
+
+## Machine Learning Algorithms
+1. Logistic Regression
+2. Decision Tree
+3. Random Forest
+
+## Model Evaluation
+The models are evaluated using:
+- Accuracy
+- Precision
+- Recall
+- F1-score
+- Confusion Matrix
+
+## Project Files
+- Jupyter Notebook
+- Water quality dataset
+- Six trained machine learning model files
+
+## Future Scope
+- Use real-time water quality sensor data.
+- Improve model performance.
+- Develop a web-based prediction application.
+- Validate predictions with laboratory testing.
+
+## Disclaimer
+This project is for educational purposes. Machine learning predictions do not replace certified laboratory water-quality testing.
