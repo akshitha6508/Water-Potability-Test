@@ -1,4 +1,4 @@
-# Water-Potability-Test
+# Water-Quality-Prediction
 Machine Learning project for water quality prediction and analysis using Python.
 # Water Quality Prediction and Analysis
 
